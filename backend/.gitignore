@@ -1,0 +1,46 @@
+results/
+uploads/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+develop-eggs/
+.installed.cfg
+*.manifest
+*.spec
+*.log
+*.txt
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+.env
+config.py
+tasks.json
+
+#added self-generated lab_loop.lock file to prevent errors when servers crash or reboot
+lab_loop.lock
+
+# ignore task Queue
+tasks.json
+
+# vector json files, DEPRECATED we now use FAISS_DB
+vector_db.json.lock
+vector_db.json.tmp
+vector_db.json
+
+# FAISS vector DB artifacts
+vector_db.index
+vector_db_meta.json
+vector_db_ids.json
+
+.env.production

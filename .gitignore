@@ -1,0 +1,19 @@
+*.zip
+deleteme.py
+.DS_Store
+*opencode.json
+
+# Log files
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Qdrant database directories
+QDrant.old/
+QDrant_test/
+*_backup/

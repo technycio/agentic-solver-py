@@ -1,0 +1,278 @@
+{
+  "1_basic_minimal": {
+    "config": "1_basic_minimal",
+    "query": "What is the capital of France?",
+    "elapsed_time": 0.5756769180297852,
+    "response_time": 0.0,
+    "answer": null,
+    "results_count": 3,
+    "results": [
+      {
+        "title": "Paris facts: the capital of France in history",
+        "url": "https://home.adelphi.edu/~ca19535/page%204.html",
+        "content": "Paris, France ## Paris facts: Paris, the **capital of France** Paris is the **capital of France**, the largest country of Europe with 550 000 km2 (65 millions inhabitants). Paris is a world capital city of shopping and fashion, with Channel, Dior, Vuitton, Yves Saint Laurent among many other top fre...",
+        "score": 0.87605256
+      },
+      {
+        "title": "Paris - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paris",
+        "content": "**Paris** is the capital and largest city of France, with an estimated city population of 2,048,472 in an area of 105.4\u00a0km2 (40.7\u00a0sq\u00a0mi), and a metropolitan population of 13,171,056 as of January\u00a02025.",
+        "score": 0.8755427
+      },
+      {
+        "title": "Paris, the capital of France, is often referred to as the \"City of Light ...",
+        "url": "https://www.instagram.com/reel/DEVmGsIMGRM/?hl=en",
+        "content": "Log In iflytours\\_ iflytours\\_\u00a0Edited\u2022 Paris, the capital of France, is often referred to as the \"City of Light\" and is renowned for its art, culture, and history. Known for its romantic ambiance, Paris boasts charming streets, world-class cuisine, chic boutiques, and vibrant cafes. The city is also...",
+        "score": 0.81347597
+      }
+    ]
+  },
+  "2_basic_with_answer": {
+    "config": "2_basic_with_answer",
+    "query": "What is the capital of France?",
+    "elapsed_time": 2.0320682525634766,
+    "response_time": 1.54,
+    "answer": "The capital of France is Paris. It is the largest city and a global hub for fashion and culture. Paris has been the capital since 1180.",
+    "results_count": 3,
+    "results": [
+      {
+        "title": "Paris facts: the capital of France in history",
+        "url": "https://home.adelphi.edu/~ca19535/page%204.html",
+        "content": "Paris, France ## Paris facts: Paris, the **capital of France** Paris is the **capital of France**, the largest country of Europe with 550 000 km2 (65 millions inhabitants). Paris is a world capital city of shopping and fashion, with Channel, Dior, Vuitton, Yves Saint Laurent among many other top fre...",
+        "score": 0.87605256
+      },
+      {
+        "title": "Paris - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paris",
+        "content": "**Paris** is the capital and largest city of France, with an estimated city population of 2,048,472 in an area of 105.4\u00a0km2 (40.7\u00a0sq\u00a0mi), and a metropolitan population of 13,171,056 as of January\u00a02025.",
+        "score": 0.8755427
+      },
+      {
+        "title": "Paris, the capital of France, is often referred to as the \"City of Light ...",
+        "url": "https://www.instagram.com/reel/DEVmGsIMGRM/?hl=en",
+        "content": "Log In iflytours\\_ iflytours\\_\u00a0Edited\u2022 Paris, the capital of France, is often referred to as the \"City of Light\" and is renowned for its art, culture, and history. Known for its romantic ambiance, Paris boasts charming streets, world-class cuisine, chic boutiques, and vibrant cafes. The city is also...",
+        "score": 0.81347597
+      }
+    ]
+  },
+  "3_basic_more_results": {
+    "config": "3_basic_more_results",
+    "query": "What is the capital of France?",
+    "elapsed_time": 1.7917158603668213,
+    "response_time": 1.25,
+    "answer": "The capital of France is Paris. It is the largest city and a global center of art, fashion, and culture. Paris has been the capital since 1180.",
+    "results_count": 5,
+    "results": [
+      {
+        "title": "Paris facts: the capital of France in history",
+        "url": "https://home.adelphi.edu/~ca19535/page%204.html",
+        "content": "Paris, France ## Paris facts: Paris, the **capital of France** Paris is the **capital of France**, the largest country of Europe with 550 000 km2 (65 millions inhabitants). Paris is a world capital city of shopping and fashion, with Channel, Dior, Vuitton, Yves Saint Laurent among many other top fre...",
+        "score": 0.87605256
+      },
+      {
+        "title": "Paris - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paris",
+        "content": "**Paris** is the capital and largest city of France, with an estimated city population of 2,048,472 in an area of 105.4\u00a0km2 (40.7\u00a0sq\u00a0mi), and a metropolitan population of 13,171,056 as of January\u00a02025.",
+        "score": 0.8755427
+      },
+      {
+        "title": "Paris, the capital of France, is often referred to as the \"City of Light ...",
+        "url": "https://www.instagram.com/reel/DEVmGsIMGRM/?hl=en",
+        "content": "Log In iflytours\\_ iflytours\\_\u00a0Edited\u2022 Paris, the capital of France, is often referred to as the \"City of Light\" and is renowned for its art, culture, and history. Known for its romantic ambiance, Paris boasts charming streets, world-class cuisine, chic boutiques, and vibrant cafes. The city is also...",
+        "score": 0.81347597
+      },
+      {
+        "title": "List of capitals of France - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_capitals_of_France",
+        "content": "Jump to content ## Contents # List of capitals of France * Edit * Edit * Page information * Cite this page * Download QR code * Download as PDF * Wikidata item This is a chronological list of capitals of France. [edit] * Versailles (1871), the French Third Republic established Versailles as its prov...",
+        "score": 0.7827459
+      },
+      {
+        "title": "Paris , the capital and largest city of France, is located in ... - Facebook",
+        "url": "https://www.facebook.com/61551442420211/posts/paris-the-capital-and-largest-city-of-france-is-located-in-the-northern-part-of-/122180773544048080/",
+        "content": "Paris , the capital and largest city of France, is located in the northern part of the country on the banks of the Seine River . Including the surrounding metropolitan area, the population of Greater Paris reaches around 13 million people . In the 19th century, the city underwent major transformatio...",
+        "score": 0.78194773
+      }
+    ]
+  },
+  "4_advanced_with_answer": {
+    "config": "4_advanced_with_answer",
+    "query": "What is the capital of France?",
+    "elapsed_time": 2.3758151531219482,
+    "response_time": 1.86,
+    "answer": "The capital of France is Paris. It has been the capital since 1944. Paris is the largest city in France.",
+    "results_count": 3,
+    "results": [
+      {
+        "title": "List of capitals of France - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_capitals_of_France",
+        "content": "This is a chronological list of capitals of France. The capital of France has been Paris since its liberation in 1944.\n\n## Chronology\n\n[edit]",
+        "score": 0.8993429
+      },
+      {
+        "title": "Paris facts: the capital of France in history",
+        "url": "https://home.adelphi.edu/~ca19535/page%204.html",
+        "content": "|  |  |  |  |  |  |  |\n ---  ---  --- \n| Home | Spain | Sydney | San Francisco | Paris | Las Vegas | Maui |\n\n  \n Paris, France\n\n  \n\n## Paris facts: Paris, the capital of France\n\nParis is the capital of France, the largest country of Europe with 550 000 km2 (65 millions inhabitants).\n\nParis has 2.234...",
+        "score": 0.89324445
+      },
+      {
+        "title": "Paris - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paris",
+        "content": "Coordinates: 48\u00b051\u203224\u2033N 2\u00b021\u20328\u2033E\ufeff / \ufeff48.85667\u00b0N 2.35222\u00b0E\ufeff / 48.85667; 2.35222_region:FR-75C)\n\nFrom Wikipedia, the free encyclopedia\n\nCapital and largest city of France\n\nThis article is about the capital city of France. For other uses, see Paris (disambiguation) \"Paris (disambiguation)\").\n\n\"Parisien...",
+        "score": 0.8790744
+      }
+    ]
+  },
+  "5_advanced_detailed": {
+    "config": "5_advanced_detailed",
+    "query": "What is the capital of France?",
+    "elapsed_time": 2.6788899898529053,
+    "response_time": 2.1,
+    "answer": "Paris is the capital city of France.",
+    "results_count": 5,
+    "results": [
+      {
+        "title": "List of capitals of France - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_capitals_of_France",
+        "content": "This is a chronological list of capitals of France. The capital of France has been Paris since its liberation in 1944.\n\n## Chronology\n\n[edit] [...] Tours (10\u201313 June 1940), the city served as the temporary capital of France during World War II after the government fled Paris due to the German advanc...",
+        "score": 0.8993429
+      },
+      {
+        "title": "Paris facts: the capital of France in history",
+        "url": "https://home.adelphi.edu/~ca19535/page%204.html",
+        "content": "|  |  |  |  |  |  |  |\n ---  ---  --- \n| Home | Spain | Sydney | San Francisco | Paris | Las Vegas | Maui |\n\n  \n Paris, France\n\n  \n\n## Paris facts: Paris, the capital of France\n\nParis is the capital of France, the largest country of Europe with 550 000 km2 (65 millions inhabitants).\n\nParis has 2.234...",
+        "score": 0.89324445
+      },
+      {
+        "title": "Paris - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paris",
+        "content": "Coordinates: 48\u00b051\u203224\u2033N 2\u00b021\u20328\u2033E\ufeff / \ufeff48.85667\u00b0N 2.35222\u00b0E\ufeff / 48.85667; 2.35222_region:FR-75C)\n\nFrom Wikipedia, the free encyclopedia\n\nCapital and largest city of France\n\nThis article is about the capital city of France. For other uses, see Paris (disambiguation) \"Paris (disambiguation)\").\n\n\"Parisien...",
+        "score": 0.8790744
+      },
+      {
+        "title": "Paris, the capital of France, is often referred to as the \"City of Light ...",
+        "url": "https://www.instagram.com/reel/DEVmGsIMGRM/?hl=en",
+        "content": "Paris, the capital of France, is often referred to as the \"City of Light\" and is renowned for its art, culture, and history. It is home to iconic landmarks like the Eiffel Tower, Notre-Dame Cathedral, and the Louvre Museum, which houses the famous Mona Lisa. Known for its romantic ambiance, Paris bo...",
+        "score": 0.8399576
+      },
+      {
+        "title": "Paris, France - Intercultural Cities Programme - The Council of Europe",
+        "url": "https://www.coe.int/en/web/interculturalcities/paris",
+        "content": "Paris is the capital and most populous city of France. Situated on the Seine River, in the north of the country, it is in the centre of the \u00cele-de-France region, also known as the r\u00e9gion parisienne, \"Paris Region\". The City of Paris has an area of 105 km\u00b2 and a population of 2,241,346 (2014 estimate...",
+        "score": 0.8390101
+      }
+    ]
+  },
+  "6_basic_with_content": {
+    "config": "6_basic_with_content",
+    "query": "What is the capital of France?",
+    "elapsed_time": 2.721203327178955,
+    "response_time": 1.54,
+    "answer": "The capital of France is Paris. It is the largest city and a global hub for fashion and culture. Paris has been the capital since 1180.",
+    "results_count": 3,
+    "results": [
+      {
+        "title": "Paris facts: the capital of France in history",
+        "url": "https://home.adelphi.edu/~ca19535/page%204.html",
+        "content": "Paris, France ## Paris facts: Paris, the **capital of France** Paris is the **capital of France**, the largest country of Europe with 550 000 km2 (65 millions inhabitants). Paris is a world capital city of shopping and fashion, with Channel, Dior, Vuitton, Yves Saint Laurent among many other top fre...",
+        "score": 0.87605256
+      },
+      {
+        "title": "Paris - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paris",
+        "content": "**Paris** is the capital and largest city of France, with an estimated city population of 2,048,472 in an area of 105.4\u00a0km2 (40.7\u00a0sq\u00a0mi), and a metropolitan population of 13,171,056 as of January\u00a02025.",
+        "score": 0.8755427
+      },
+      {
+        "title": "Paris, the capital of France, is often referred to as the \"City of Light ...",
+        "url": "https://www.instagram.com/reel/DEVmGsIMGRM/?hl=en",
+        "content": "Log In iflytours\\_ iflytours\\_\u00a0Edited\u2022 Paris, the capital of France, is often referred to as the \"City of Light\" and is renowned for its art, culture, and history. Known for its romantic ambiance, Paris boasts charming streets, world-class cuisine, chic boutiques, and vibrant cafes. The city is also...",
+        "score": 0.81347597
+      }
+    ]
+  },
+  "7_advanced_full": {
+    "config": "7_advanced_full",
+    "query": "What is the capital of France?",
+    "elapsed_time": 3.802431106567383,
+    "response_time": 2.6,
+    "answer": "Paris is the capital of France.",
+    "results_count": 3,
+    "results": [
+      {
+        "title": "List of capitals of France",
+        "url": "https://en.wikipedia.org/wiki/List_of_capitals_of_France",
+        "content": "This is a chronological list of capitals of France. The capital of France has been Paris since its liberation in 1944.\n\n## Chronology\n\n[edit] [...] Tours (10\u201313 June 1940), the city served as the temporary capital of France during World War II after the government fled Paris due to the German advanc...",
+        "score": 0.89545894
+      },
+      {
+        "title": "Paris facts: the capital of France in history",
+        "url": "https://home.adelphi.edu/~ca19535/page%204.html",
+        "content": "|  |  |  |  |  |  |  |\n ---  ---  --- \n| Home | Spain | Sydney | San Francisco | Paris | Las Vegas | Maui |\n\n  \n Paris, France\n\n  \n\n## Paris facts: Paris, the capital of France\n\nParis is the capital of France, the largest country of Europe with 550 000 km2 (65 millions inhabitants).\n\nParis has 2.234...",
+        "score": 0.89324445
+      },
+      {
+        "title": "Paris",
+        "url": "https://en.wikipedia.org/wiki/Paris",
+        "content": "Coordinates: 48\u00b051\u203224\u2033N 2\u00b021\u20328\u2033E\ufeff / \ufeff48.85667\u00b0N 2.35222\u00b0E\ufeff / 48.85667; 2.35222_region:FR-75C)\n\nFrom Wikipedia, the free encyclopedia\n\nCapital and largest city of France\n\nThis article is about the capital city of France. For other uses, see Paris (disambiguation) \"Paris (disambiguation)\").\n\n\"Parisien...",
+        "score": 0.88178825
+      }
+    ]
+  },
+  "8_optimal_fast": {
+    "config": "8_optimal_fast",
+    "query": "What is the capital of France?",
+    "elapsed_time": 0.5537688732147217,
+    "response_time": 0.0,
+    "answer": "The capital of France is Paris. It is the largest city and a global hub for fashion and culture. Paris has been the capital since 1180.",
+    "results_count": 3,
+    "results": [
+      {
+        "title": "Paris facts: the capital of France in history",
+        "url": "https://home.adelphi.edu/~ca19535/page%204.html",
+        "content": "Paris, France ## Paris facts: Paris, the **capital of France** Paris is the **capital of France**, the largest country of Europe with 550 000 km2 (65 millions inhabitants). Paris is a world capital city of shopping and fashion, with Channel, Dior, Vuitton, Yves Saint Laurent among many other top fre...",
+        "score": 0.87605256
+      },
+      {
+        "title": "Paris - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paris",
+        "content": "**Paris** is the capital and largest city of France, with an estimated city population of 2,048,472 in an area of 105.4\u00a0km2 (40.7\u00a0sq\u00a0mi), and a metropolitan population of 13,171,056 as of January\u00a02025.",
+        "score": 0.8755427
+      },
+      {
+        "title": "Paris, the capital of France, is often referred to as the \"City of Light ...",
+        "url": "https://www.instagram.com/reel/DEVmGsIMGRM/?hl=en",
+        "content": "Log In iflytours\\_ iflytours\\_\u00a0Edited\u2022 Paris, the capital of France, is often referred to as the \"City of Light\" and is renowned for its art, culture, and history. Known for its romantic ambiance, Paris boasts charming streets, world-class cuisine, chic boutiques, and vibrant cafes. The city is also...",
+        "score": 0.81347597
+      }
+    ]
+  },
+  "9_optimal_quality": {
+    "config": "9_optimal_quality",
+    "query": "What is the capital of France?",
+    "elapsed_time": 0.8498208522796631,
+    "response_time": 0.26,
+    "answer": "Paris is the capital and largest city of France.",
+    "results_count": 3,
+    "results": [
+      {
+        "title": "List of capitals of France - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_capitals_of_France",
+        "content": "This is a chronological list of capitals of France. The capital of France has been Paris since its liberation in 1944.\n\n## Chronology\n\n[edit]",
+        "score": 0.8993429
+      },
+      {
+        "title": "Paris facts: the capital of France in history",
+        "url": "https://home.adelphi.edu/~ca19535/page%204.html",
+        "content": "|  |  |  |  |  |  |  |\n ---  ---  --- \n| Home | Spain | Sydney | San Francisco | Paris | Las Vegas | Maui |\n\n  \n Paris, France\n\n  \n\n## Paris facts: Paris, the capital of France\n\nParis is the capital of France, the largest country of Europe with 550 000 km2 (65 millions inhabitants).\n\nParis has 2.234...",
+        "score": 0.89324445
+      },
+      {
+        "title": "Paris - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paris",
+        "content": "Coordinates: 48\u00b051\u203224\u2033N 2\u00b021\u20328\u2033E\ufeff / \ufeff48.85667\u00b0N 2.35222\u00b0E\ufeff / 48.85667; 2.35222_region:FR-75C)\n\nFrom Wikipedia, the free encyclopedia\n\nCapital and largest city of France\n\nThis article is about the capital city of France. For other uses, see Paris (disambiguation) \"Paris (disambiguation)\").\n\n\"Parisien...",
+        "score": 0.8790744
+      }
+    ]
+  }
+}
